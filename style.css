@@ -1,0 +1,65 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    color: #E5E9EC;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #7C616C;
+}
+#container{
+    margin: 50px;
+    height: 350px;
+    width: 350px;
+    display: flex;
+    justify-content: space-around;
+    align-content: space-around;
+    flex-wrap: wrap;
+    border: 2px solid;
+    border-radius: 10px;
+     box-shadow: 2px 2px 2px;
+     background-color: #EAFDF8;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px;
+    font-size: xx-large;
+    color: black;
+    background-color: #D1B1CB;
+}
+.box:hover{
+    cursor: pointer;
+}
+
+.hide{
+    visibility: hidden;
+    padding: 5px;
+    background-color: #271F30;
+    color: white;
+    border-radius: 10px;
+}
+#winnerAnnounce{
+    font-size: 30px;
+    margin-top: 20px;
+    padding: 5px;
+    background-color: #271F30;
+    color: white;
+    border-radius: 10px;
+    
+}
+#reset{
+    height: 50px;
+    width: 120px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px;
+    font-size: x-large;
+    color: black;
+    background-color: #D1B1CB;
+
+}
